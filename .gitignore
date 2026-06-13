@@ -1,0 +1,7 @@
+.build/
+.swiftpm/
+Package.resolved
+USBSound.app/
+USBSound.dmg
+dmg-stage/
+.DS_Store
